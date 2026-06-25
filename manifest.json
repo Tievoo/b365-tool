@@ -1,0 +1,24 @@
+{
+    "name": "Bet365 Tool",
+    "description": "Una herramienta para gestionar apuestas existentes en Bet365, permitiendo el auto-cashout",
+    "version": "1.0",
+    "manifest_version": 3,
+    "permissions": [
+        "activeTab",
+        "scripting"
+    ],
+    "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "dist/content.js"
+            ]
+        }
+    ],
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": "b365.png"
+    }
+}

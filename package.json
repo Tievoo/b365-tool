@@ -1,0 +1,15 @@
+{
+  "name": "b365",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "^1.3.14",
+    "chrome-types": "^0.1.429"
+  },
+  "scripts": {
+    "build": "bun build ./src/popup.ts ./src/content.ts --outdir ./dist",
+    "watch": "bun build ./src/popup.ts ./src/content.ts --outdir ./dist --watch"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
